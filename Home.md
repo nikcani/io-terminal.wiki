@@ -12,3 +12,4 @@
 - evtl. Handyapp, die die Funktion des Scanners ersetzt
 
 ## Skizze
+[Architekturskizze](https://github.com/nikcani/smart-inventory/blob/main/README.md#architecture)

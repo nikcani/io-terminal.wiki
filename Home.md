@@ -1,5 +1,9 @@
 # Architektur
 - Zentrale Datenbank
+  - Ideen
+    - https://nova.laravel.com/docs/3.0/installation.html
+    - https://erpnext.com/
+    - https://snipeitapp.com
 - Scanner
   - QR-Code, Barcode, usw. Scan
   - Auswahl: Einbuchung oder Ausbuchung

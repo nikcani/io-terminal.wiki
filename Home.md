@@ -1,7 +1,4 @@
-# Abstract
-Das Smart Inventory System ermöglicht die schnelle und sichere Inventarisierung unterschiedlichster Objekte. Es ermöglicht die geordnete Ablage, einen guten Überblick und einen schnellen Zugriff. Jegliche Transaktion wird protokolliert und ist einer Person zugeordnet. Das System ist schnell, robust und einfach in der Handhabung.
-
-## Architektur
+# Architektur
 - Zentrale Datenbank
 - Scanner
   - QR-Code, Barcode, usw. Scan

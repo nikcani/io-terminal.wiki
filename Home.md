@@ -12,10 +12,3 @@
 - evtl. Handyapp, die die Funktion des Scanners ersetzt
 
 ## Skizze
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```

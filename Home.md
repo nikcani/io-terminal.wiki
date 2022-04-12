@@ -9,6 +9,7 @@
   - Auswahl: Einbuchung oder Ausbuchung
   - Benutzererkennung (z.B. NFC)
 - Übersicht über das Inventar mittels Webanwendung
+- Ausbau: Lampe zeigt Location bei Abholung/Rückgabe an
 - evtl. Handyapp, die die Funktion des Scanners ersetzt
 
 ## Skizze

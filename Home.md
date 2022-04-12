@@ -13,3 +13,4 @@
 
 ## Skizze
 [Architekturskizze](https://github.com/nikcani/smart-inventory/blob/main/README.md#architecture)
+![image](https://user-images.githubusercontent.com/11981162/162918745-049563c1-10db-4623-846e-55b3808940b9.png)

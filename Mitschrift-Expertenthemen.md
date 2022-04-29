@@ -1,6 +1,4 @@
-# IoT Expertenthemen
-
-## Node-RED
+# Node-RED
 - https://wiki.moxd.io/display/IOT2022/Node+Red
 - ease of use
 - läuft auch auf schwacher Hardware
@@ -8,7 +6,7 @@
     - custom nodes möglich
 - speichert nur in JSON
 
-## Micropython
+# Micropython
 - https://wiki.moxd.io/display/IOT2022/MicroPython
 - python interpreter for microcontroller
     - Einschränkungen
@@ -16,7 +14,7 @@
         - daher: nicht jede externe python lib tut einfach, nur mit glück oder spezielle libs tun
 - python 3
 
-## Rhasspy Voice Assistant
+# Rhasspy Voice Assistant
 - https://wiki.moxd.io/display/IOT2022/Rhasspy+Voice+Assistant
 - Wofür
     - Smarthome
@@ -28,7 +26,7 @@
     - Höhere Kosten (Einrichtung und Betrieb)
 - Mindestens: R-PI 4B
 
-## CoAP
+# CoAP
 - https://wiki.moxd.io/display/IOT2022/CoAP
 - IoT Network Com Protocol
 - light weight
@@ -41,10 +39,10 @@
 - DDOS anfällig
 - DTLS wie TLS
 
-## ZigBee
+# ZigBee
 - https://wiki.moxd.io/display/IOT2022/ZigBee
 
-## Beacons und Bluetooth LE
+# Beacons und Bluetooth LE
 - https://wiki.moxd.io/display/IOT2022/Beacons+und+Bluetooth+LE
 - B LE = Bluetooth mit geringem Stromverbrauch
 - Beacons
@@ -56,13 +54,13 @@
     - CWA
 - Läuft auf quasi allen Smartphones
 
-## RFID & NFC
+# RFID & NFC
 - https://wiki.moxd.io/pages/viewpage.action?pageId=114298723
 - Initiator
 - Target (Passive Mode)
 - Suchen, Identifizieren, Verfolgen und Kommunizieren
 
-## LoRa & LoRaWAN
+# LoRa & LoRaWAN
 - https://wiki.moxd.io/pages/viewpage.action?pageId=114298675
 - LoRa Funktechnik
     - Stromsparend
@@ -77,7 +75,7 @@
     - (noch) kein globales Netzwerk
     - recht wenige (256) Geräte pro Gateway
 
-## Thread
+# Thread
 - https://wiki.moxd.io/display/IOT2022/Matter+and+Thread
 - Netzwerkprotokoll
 - funktioniert ohne Hub/Gateway
@@ -87,28 +85,28 @@
 - stromsparend
 - open source (anders als zigbee)
 
-## Matter
+# Matter
 - https://wiki.moxd.io/display/IOT2022/Matter+and+Thread
 - ersetzt/ergänzt höhere ZigBee/homekit/... Schichten (Anwendungsschicht)
 - setzt je nach Gerät und Use Case auf Thread, WiFi, Ethernet oder Bluetooth LE
 - offener und einheitlicher IoT Standard
 
-## 5G
+# 5G
 - https://wiki.moxd.io/display/IOT2022/5G
 - IoT Bedarf: mehr Geräte pro Zelle
 - außerdem: mehr Bandbreite und geringere Latenz
 - geringere Reichweite, aktuell schlechte Abdeckung
 - Nachteile: Sicherheitsprobleme durch Komplexität, höherer Energiebedarf
 
-## Mongoose
+# Mongoose
 - https://wiki.moxd.io/display/IOT2022/Mongoose+OS
 - zu viel Overhead
 - gut für Prototypes
 
-## Espruino
+# Espruino
 - https://wiki.moxd.io/display/IOT2022/Espruino
 - JavaScript subset auf Microcontroller
 - event based programming erlaubt stromsparenden Einsatz
 
-## MQTT
+# MQTT
 - https://wiki.moxd.io/display/IOT2022/MQTT

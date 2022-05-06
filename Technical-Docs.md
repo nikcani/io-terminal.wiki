@@ -1,0 +1,2 @@
+# LED Strip
+https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-use

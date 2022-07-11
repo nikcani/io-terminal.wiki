@@ -1,7 +1,7 @@
 # LED Strip
 https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-use
 
-# Serial Protocol Idea
+# Serial Protocol
 _originated from [this issue](https://github.com/nikcani/smart-inventory/issues/4#issuecomment-1123724680)_
 
 ## ESP to PI

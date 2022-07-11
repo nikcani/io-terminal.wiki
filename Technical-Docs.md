@@ -33,35 +33,43 @@ Whitespaces will be used as fill in characters for operation or data lines that 
 
 ### Operations
 ```
-"Xoperation      "
+"operation       "
 "DATAdataDATAdata"
 "dataDATAdataDATA"
+"#"
 
-"Xdisplay_print  "
+"display_print   "
 "HELLO WORLD!    "
 "YES           NO"
+"#"
 
-"Xdisplay_clear  "
+"display_clear   "
 "                "
 "                "
+"#"
 
-"Xdisplay_color  "
+"display_color   "
 "255 000 000     "
 "                "
+"#"
 
-"Xli_activate    " // li = LightIndicator
+"li_activate     " // li = LightIndicator
 "                " // Data has to define the led id (demo 0-5) and color.
 "                " // Brightness will always be 100%.
+"#"
 
-"Xli_clear       " // li = LightIndicator
+"li_clear        " // li = LightIndicator
 "                "
 "                "
+"#"
 
-"Xlock_open      "
+"lock_open       "
 "                "
 "                "
+"#"
 
-"Xlock_close     "
+"lock_close      "
 "                "
 "                "
+"#"
 ```

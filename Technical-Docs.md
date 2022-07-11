@@ -49,17 +49,13 @@ Whitespaces will be used as fill in characters for operation or data lines that 
 "255 000 000     "
 "                "
 
-"Xli_clear_all   " // li = LightIndicator
-"                "
-"                "
-
-"Xli_turn_off    " // li = LightIndicator
-"                "
-"                "
-
 "Xli_turn_on     " // li = LightIndicator
 "                " // Data has to define the led id (demo 0-5) and color.
 "                " // Brightness will always be 100%.
+
+"Xli_clear       " // li = LightIndicator
+"                "
+"                "
 
 "Xlock_open      "
 "                "

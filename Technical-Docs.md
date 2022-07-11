@@ -25,9 +25,8 @@ One operation per line.
 
 ## PI to ESP
 One communication package contains three lines that are each 16 characters (bytes) long.  
-The first line contains the operation prefixed with a control character to identify if the received line is an operation. The following two lines will be interpreted as data.
-
-*The control character has to be defined and will be represented as an X in the following  text.*
+The first line contains the operation. The following two lines will be interpreted as data.
+After each package, the control character "#" has to be send.
 
 Whitespaces will be used as fill in characters for operation or data lines that are shorter than 16 to make them long enough.
 

@@ -13,9 +13,9 @@ Vorbedingung: Artikel-Status ist im Snipe IT "angefordert" oder "abgeholt", NFC 
 
 ## Artikel aus der Packstation holen
 Vorbedingung: Artikel-Status ist im Snipe IT "abholbereit" oder "rückgabebereit", NFC Scanner aktiv
-1. NFC Karte wird gelesen und ID in Snipe IT abgeglichen (Kunde oder Mitarbeiter)
+1. NFC Karte wird gelesen und ID in Snipe IT abgeglichen (Kunde oder Mitarbeiter), NFC Scanner aus
    * exception: keine Übereinstimmung -> Abbruch, NFC Scanner
-2. Über Buttons wird "Ausleihe" (bzw. "Rücknahme") ausgewählt
+2. ESP start, Über Buttons wird "Ausleihe" (bzw. "Rücknahme") ausgewählt
 3. Pi übermittelt, in welchem Fach sich Artikel für den Abholer befinden -> Signal an ESP (Diode leuchtet, Verriegelung öffnen)
    * alternative: auch hier Abbruchmöglichkeit?
 4. Artikel werden herausgeholt, Fach geschlossen (verriegelt), Diode aus 

@@ -5,7 +5,7 @@ Vorbedingung: Artikel-Status ist im Snipe IT "angefordert" oder "abgeholt", NFC 
 2. ESP start, über Buttons wird "Rückgabe" (bzw. "Hinterlegen") ausgewählt, Anzeige: Artikel scannen [Nachricht von ESP]
 3. Pi-Kamera aktiviert, QR Codes werden gescannt, Pi-Kamera aus 
    * alternative: über Button Abbruch, Pi-Kamera aus, NFC Scanner aktiviert
-4. Pi übermittelt, welche Fächer frei sind und wählt eines aus -> [Nachricht an ESP] Diode leuchtet, Verriegelung öffnen
+4. Pi ermittelt, welche Fächer frei sind und wählt eines aus -> [Nachricht an ESP] Diode leuchtet, Verriegelung öffnen
    * alternative: auch hier Abbruchmöglichkeit?
 5. Artikel werden hineingelegt, Fach geschlossen (verriegelt), Diode aus (Vertrauensbasis, ob Artikel wirklich hineingelegt) [Nachricht von ESP]
 6. Pi(?) speichert für welchen Nutzer Artikel in welchem Fach hinterlegt [Nachricht an Snipe IT] [Nachricht an Pi]

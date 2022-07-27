@@ -1,0 +1,22 @@
+## Artikel in die Packstation legen
+Vorbedingung: Artikel-Status ist im Snipe IT "angefordert" oder "abgeholt", NFC Scanner aktiv
+1. NFC Karte wird gelesen und ID in Snipe IT abgeglichen (Kunde oder Mitarbeiter), NFC Scanner aus
+   * exception: keine Übereinstimmung -> Abbruch, NFC Scanner 
+2. ESP start, über Buttons wird "Rückgabe" (bzw. "Hinterlegen") ausgewählt, Anzeige: Artikel scannen
+3. Pi-Kamera aktiviert, QR Codes werden gescannt, Pi-Kamera aus
+   * alternative: über Button Abbruch, Pi-Kamera aus, NFC Scanner aktiviert
+4. Pi übermittelt, welche Fächer frei sind und wählt eines aus -> Signal an ESP (Diode leuchtet, Verriegelung öffnen)
+   * alternative: auch hier Abbruchmöglichkeit?
+5. Artikel werden hineingelegt, Fach geschlossen (verriegelt), Diode aus (Vertrauensbasis, ob Artikel wirklich hineingelegt)
+6. Pi(?) speichert für welchen Nutzer Artikel in welchem Fach hinterlegt
+7. Status für Artikel in Snipe IT auf "abholbereit" oder "rückgabebereit" geändert
+
+## Artikel aus der Packstation holen
+Vorbedingung: Artikel-Status ist im Snipe IT "abholbereit" oder "rückgabebereit", NFC Scanner aktiv
+1. NFC Karte wird gelesen und ID in Snipe IT abgeglichen (Kunde oder Mitarbeiter)
+   * exception: keine Übereinstimmung -> Abbruch, NFC Scanner
+2. Über Buttons wird "Ausleihe" (bzw. "Rücknahme") ausgewählt
+3. Pi übermittelt, in welchem Fach sich Artikel für den Abholer befinden -> Signal an ESP (Diode leuchtet, Verriegelung öffnen)
+   * alternative: auch hier Abbruchmöglichkeit?
+4. Artikel werden herausgeholt, Fach geschlossen (verriegelt), Diode aus 
+5. Status für Artikel in Snipe IT auf "abgeholt" oder "zurückgegeben" geändert

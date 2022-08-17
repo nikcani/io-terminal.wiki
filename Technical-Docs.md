@@ -53,8 +53,8 @@ Whitespaces will be used as fill in characters for operation or data lines that 
 "#"
 
 "li_activate     " // li = LightIndicator
-"                " // Data has to define the led id (demo 0-5) and color.
-"                " // Brightness will always be 100%.
+"4               " // Data has to define the led id (demo 0-5) and color.
+"000 255 000     " // Brightness will always be 100%.
 "#"
 
 "li_clear        " // li = LightIndicator

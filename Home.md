@@ -9,8 +9,55 @@
 - evtl. Handyapp, die die Funktion des Scanners ersetzt
 
 ## Skizze
-[Architekturskizze](https://github.com/nikcani/smart-inventory/blob/main/README.md#architecture)  
-![image](https://user-images.githubusercontent.com/11981162/162920888-fb9ae5a3-3c88-4218-91b0-6c2555044f46.png)
+```mermaid
+graph TD
+
+USER(fa:fa-user User)
+
+BROWSER[fa:fa-desktop Device with Webbrowser]
+
+SNIPEIT[fa:fa-database SNIPE-IT]
+
+PI[[fa:fa-microchip PI]]
+CAMERA[fa:fa-barcode PI Camera]
+NFCSCANNER[fa:fa-wifi NFC Scanner]
+
+ESP[[fa:fa-microchip ESP]]
+LED[fa:fa-lightbulb LEDs]
+BUTTONS[fa:fa-toggle-on Buttons]
+DISPLAY[fa:fa-tv Display]
+LOCK[fa:fa-lock Lock]
+
+USER-->|interacts with|BROWSER
+USER-->|sees|DISPLAY
+USER-->|authorizes at|NFCSCANNER
+USER-->|presses|BUTTONS
+USER-->|uses|CAMERA
+
+DISPLAY-->|presents|USER
+LED-->|indicate|USER
+
+BROWSER-->|HTTP Request|SNIPEIT
+SNIPEIT-->|HTTP Response|BROWSER
+
+PI-->|HTTP Request|SNIPEIT
+SNIPEIT-->|HTTP Response|PI
+
+NFCSCANNER-->|send code|PI
+PI-->|request code|NFCSCANNER
+
+CAMERA-->|stream|PI
+PI-->|activate|CAMERA
+
+ESP-->|serial bus|PI
+PI-->|serial bus|ESP
+
+ESP-->|controls|LED
+ESP-->|controls|DISPLAY
+ESP-->|controls|LOCK
+
+BUTTONS-->|interrupt|ESP
+```
 
 # Ideas 
 - Packstation- erweiterung- analogie

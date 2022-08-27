@@ -66,3 +66,7 @@ BUTTONS-->|interrupt|ESP
 - Schließmechanismus - Lichtschranke 
 - Neopixel library _nur_ für PlatformIO? Auch für MicroPython Esproino
 - Warum Resperry PI? Warum ESP?
+
+# Problems
+
+- Zu wenig Stromstärke über USB 2.0 vom PI: https://www.elektronik-kompendium.de/sites/com/2212141.htm

@@ -1,17 +1,38 @@
 # Einleitung
 https://youtu.be/dQw4w9WgXcQ
 
-# Hauptteil
-lorem
+Weg zur Projektidee
 
-## A
-ipsum
+# Projektbeschreibung
+Ablauf beschreiben
 
-## B
-dolor
+## Verwendete Technologien
+Expertenthemen besprechen und warum machen wir was.
 
-## C
-sit amet
+### Architektur
+Beschreiben
+
+#### Skizze
+BILD
+
+#### Technische Hürden
+- ausreichende Stromversorgung
+- Zeitaufwand PI flashen OPEN-CV
+
+## Reflexion der Projekt- und Teamarbeit
+bla bla
+
+### Beiträge der Projektmitglieder
+
+# Fazit
+
+## Projektergebnis
+### technisch
+### teambezogen
+
+## Mögliche Weiterentwicklung
+### technisch
+### teambezogen
 
 # Danksagungen
 *Prof. Dr. Böhmer, Jannik Blähser & Johannes Frielingsdorf*
